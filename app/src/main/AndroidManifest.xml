@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <queries>
+    <package android:name="com.retroarch.aarch64"/>
+    <package android:name="com.retroarch"/>
+    <package android:name="me.magnum.melonds"/>
+    <package android:name="org.azahar_emu.azahar"/>
+    <package android:name="io.github.lime3ds.android"/>
+    <package android:name="org.dolphinemu.dolphinemu"/>
+    <package android:name="info.cemu.cemu"/>
+    <package android:name="dev.eden.eden_emulator"/>
+    <intent><action android:name="android.intent.action.MAIN"/></intent>
+  </queries>
+  <application android:label="Launcher DIY" android:theme="@android:style/Theme.Material.NoActionBar">
+    <activity android:name=".MainActivity" android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+    </activity>
+  </application>
+</manifest>
